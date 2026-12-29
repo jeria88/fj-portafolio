@@ -1,14 +1,14 @@
 ---
-const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20reservar%20un%20cupo%20de%20la%20oferta%20de%20enero.';
+const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20el%20volante%20y%20quiero%20cotizar%20una%20web.';
 ---
-<section id="contacto" class="py-16 sm:py-20 px-5 sm:px-6">
+<section id="contacto" class="py-16 sm:py-20 px-5 sm:px-6 bg-canvas-alt border-t border-line">
   <div class="max-w-3xl mx-auto text-center bg-surface rounded-3xl border border-line p-8 sm:p-12 shadow-sm">
-    <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-3">Hasta el 03 de enero</p>
+    <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-3">Hasta el 03 de enero · 5 cupos</p>
     <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-4">
-      Asegura tu cupo de enero hoy
+      Cotiza tu página web por WhatsApp
     </h2>
-    <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-7 max-w-xl mx-auto">
-      Escríbeme por WhatsApp indicando si buscas <strong class="text-ink font-semibold">Página Web ($79.990)</strong> o <strong class="text-ink font-semibold">IA para tu negocio ($179.990)</strong>. Reservas con 50% por transferencia y pagas el saldo al final de enero.
+    <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-7 max-w-xl mx-auto tabular-price">
+      Web de hasta 5 secciones por <strong class="text-ink font-semibold">$79.990</strong>. Reservas con <strong class="text-ink font-semibold">$39.995</strong> por transferencia y pagas el saldo al finalizar en enero.
     </p>
 
     <a
@@ -24,12 +24,12 @@ const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20p%C3%
     </a>
 
     <p class="text-xs text-ink-subtle mt-4">
-      Respuesta directa de Franco Jeria · Temuco, Chile
+      Atención directa de Franco Jeria · Temuco, Chile
     </p>
   </div>
 </section>
 
-<footer class="border-t border-line bg-canvas-alt px-5 sm:px-6 pt-8 pb-24 md:pb-8">
+<footer class="border-t border-line bg-canvas px-5 sm:px-6 pt-8 pb-24 md:pb-8">
   <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-subtle">
     <p>© 2026 Franco Jeria Castro · Temuco, Chile</p>
     <div class="flex flex-wrap items-center justify-center gap-5">
@@ -43,8 +43,8 @@ const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20p%C3%
 <!-- Barra fija solo móvil -->
 <div class="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-line bg-surface/95 backdrop-blur-md px-4 py-2.5 flex items-center justify-between gap-3">
   <div class="leading-tight">
-    <p class="text-xs font-bold text-ink">Oferta hasta 03 ene</p>
-    <p class="text-[11px] text-ink-subtle tabular-price">Web $79.990 · IA $179.990</p>
+    <p class="text-xs font-bold text-ink tabular-price">Web $79.990 · hasta 03 ene</p>
+    <p class="text-[11px] text-ink-subtle tabular-price">Reserva $39.995 · Temuco</p>
   </div>
   <a
     href={waUrl}

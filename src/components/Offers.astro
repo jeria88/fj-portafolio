@@ -1,147 +1,217 @@
 ---
-const waWeb = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20quiero%20reservar%20un%20cupo%20de%20P%C3%A1gina%20Web%20(%2479.990)%20para%20enero.';
-const waIA = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20me%20interesa%20la%20implementaci%C3%B3n%20de%20IA%20para%20mi%20negocio%20(%24179.990)%20con%20asesor%C3%ADa%20en%20enero.';
-const waDuda = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20tengo%20una%20consulta%20r%C3%A1pida%20sobre%20la%20oferta%20de%20enero.';
+const waWeb = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20el%20volante%20y%20quiero%20cotizar%20una%20web.';
+const waIA = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20me%20interesa%20la%20alternativa%20de%20IA%20(%24179.990)%20para%20un%20flujo%20de%20mi%20negocio.';
+
+const proofItems = [
+  {
+    name: 'AMUN Arquitectura',
+    url: 'https://amunarquitectura.cl',
+    urlLabel: 'amunarquitectura.cl',
+    image: '/img/projects/amun-desktop.webp',
+    alt: 'Captura del sitio AMUN Arquitectura',
+    did: 'Diseñé y publiqué un sitio multipágina con sus servicios, preguntas frecuentes, formulario y botón a WhatsApp.',
+  },
+  {
+    name: 'ARQit',
+    url: 'https://arqit.eead.cl',
+    urlLabel: 'arqit.eead.cl',
+    image: '/img/projects/arqit-desktop.webp',
+    alt: 'Captura del sitio ARQit',
+    did: 'Construí la portada y secciones de presentación adaptadas a celular para un estudio de arquitectura e ingeniería.',
+  },
+  {
+    name: 'Endonautas',
+    url: 'https://endonautas.cl',
+    urlLabel: 'endonautas.cl',
+    image: '/img/endonautas/espejo.webp',
+    alt: 'Captura de la plataforma Endonautas con IA',
+    did: 'Desarrollé una plataforma propia con cuestionarios interactivos y un asistente de IA que responde usando mi base de conocimiento.',
+  },
+];
 ---
 <section id="oferta" class="py-16 sm:py-20 px-5 sm:px-6 bg-canvas-alt border-y border-line">
   <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-10 sm:mb-12">
-      <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Oferta fin de año · Vence el 03 de enero</p>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-3">
-        Dos opciones claras, precios de lanzamiento
+    <!-- OFERTA PRINCIPAL: WEB -->
+    <div class="max-w-2xl mb-8">
+      <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Oferta principal · Válida hasta el 03 de enero</p>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight">
+        Qué incluye tu página web de $79.990
       </h2>
-      <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
-        Abro cupos de enero a valor promocional para trabajar directo con negocios locales. Desde febrero aplican tarifas regulares.
-      </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
-      <!-- Tarjeta Web -->
-      <article class="flex flex-col bg-surface rounded-2xl border-2 border-accent p-6 sm:p-8 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <span class="px-3 py-1 rounded-full bg-accent-soft text-accent-dark text-xs font-bold uppercase tracking-wide">
-            Solo 5 cupos · Enero
-          </span>
-          <span class="text-xs font-semibold text-ink-subtle">Válido hasta 03 ene</span>
+    <article class="bg-surface rounded-3xl border-2 border-accent p-6 sm:p-9 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div class="lg:col-span-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-soft text-accent-dark text-xs font-bold uppercase tracking-wide mb-4">
+          <span>Solo 5 cupos en enero</span>
         </div>
 
-        <h3 class="text-2xl font-extrabold text-ink leading-snug mb-2">
-          Página web para tu negocio
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mb-2">
+          Web para tu negocio
         </h3>
-        <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-5">
-          Ideal para locales, consultas, oficios y pymes que necesitan verse profesionales y recibir clientes por WhatsApp.
-        </p>
 
-        <div class="pb-5 mb-5 border-b border-line">
-          <div class="flex items-baseline gap-2">
-            <span class="text-4xl sm:text-[42px] font-extrabold text-ink tracking-tight tabular-price">$79.990</span>
-            <span class="text-sm font-semibold text-ink-subtle">CLP</span>
-          </div>
-          <p class="text-sm text-accent-dark font-semibold mt-1.5 tabular-price">
-            Reserva con 50% ($39.995) · Saldo al final de enero
-          </p>
-          <p class="text-xs text-ink-subtle mt-1">Pago por transferencia bancaria</p>
+        <div class="flex items-baseline gap-2 mb-2">
+          <span class="text-5xl font-extrabold text-ink tracking-tight tabular-price">$79.990</span>
+          <span class="text-sm font-semibold text-ink-subtle">CLP</span>
         </div>
 
-        <ul class="space-y-2.5 text-sm text-ink-muted mb-6 flex-1">
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Página completa de hasta 5 secciones (servicios, fotos, ubicación y contacto).</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Diseño rápido y adaptable a celular, computador y tablet.</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Botón directo a tu WhatsApp, horarios y enlace a mapa.</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>1 ronda de ajustes y publicación en enero con hosting estático gratuito.</span>
-          </li>
-          <li class="flex items-start gap-2.5 text-ink-subtle">
-            <svg class="w-4 h-4 text-ink-subtle mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
-            <span>Dominio <strong class="font-semibold text-ink-muted">.cl</strong> aparte (se compra a tu nombre en NIC Chile).</span>
-          </li>
-        </ul>
+        <p class="text-sm sm:text-base font-semibold text-accent-dark tabular-price mb-1">
+          Reserva con $39.995 · saldo ($39.995) al finalizar el trabajo
+        </p>
+        <p class="text-xs text-ink-subtle mb-6">
+          Pago por transferencia bancaria. Oferta válida hasta el 03 de enero; desde febrero aplica tarifa regular.
+        </p>
 
         <a
           href={waWeb}
           target="_blank"
           rel="noopener"
-          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-wa hover:bg-wa-hover text-white font-semibold text-sm sm:text-base transition-colors"
+          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-wa hover:bg-wa-hover text-white font-semibold text-base transition-colors"
         >
-          <span>Reservar cupo Web por WhatsApp</span>
+          <span>Reservar cupo por WhatsApp</span>
         </a>
-      </article>
-
-      <!-- Tarjeta IA -->
-      <article class="flex flex-col bg-surface rounded-2xl border border-line p-6 sm:p-8 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <span class="px-3 py-1 rounded-full bg-canvas-alt text-ink text-xs font-bold uppercase tracking-wide border border-line">
-            Incluye 30 días de asesoría
-          </span>
-          <span class="text-xs font-semibold text-ink-subtle">Válido hasta 03 ene</span>
-        </div>
-
-        <h3 class="text-2xl font-extrabold text-ink leading-snug mb-2">
-          IA aplicada a tu negocio
-        </h3>
-        <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-5">
-          Para negocios que quieren usar inteligencia artificial en tareas concretas y ahorrar horas cada semana durante enero.
+        <p class="text-xs text-ink-subtle text-center mt-2.5">
+          Mensaje listo: «Hola Franco, vi el volante y quiero cotizar una web.»
         </p>
+      </div>
 
-        <div class="pb-5 mb-5 border-b border-line">
-          <div class="flex items-baseline gap-2">
-            <span class="text-4xl sm:text-[42px] font-extrabold text-ink tracking-tight tabular-price">$179.990</span>
-            <span class="text-sm font-semibold text-ink-subtle">CLP</span>
-          </div>
-          <p class="text-sm text-accent-dark font-semibold mt-1.5 tabular-price">
-            Reserva con 50% ($89.995) · Saldo al final de enero
-          </p>
-          <p class="text-xs text-ink-subtle mt-1">Pago por transferencia bancaria</p>
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-2.5">Qué son «hasta 5 secciones»</h4>
+          <ol class="space-y-1.5 text-sm text-ink-muted list-decimal list-inside leading-relaxed">
+            <li>Portada clara con botón a WhatsApp</li>
+            <li>Servicios o productos principales</li>
+            <li>Quiénes son y experiencia</li>
+            <li>Galería o trabajos realizados</li>
+            <li>Horarios, ubicación/mapa y contacto</li>
+          </ol>
+          <p class="text-xs text-ink-subtle mt-2">Se ajusta a tu rubro. Incluye diseño para celular, 1 ronda de ajustes y hosting estático gratuito.</p>
         </div>
 
-        <ul class="space-y-2.5 text-sm text-ink-muted mb-6 flex-1">
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Diagnóstico inicial de tu negocio para detectar dónde la IA sí te ahorra tiempo o dinero.</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Implementación práctica: respuestas frecuentes, cotizaciones, textos o flujos internos según tu rubro.</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Capacitación práctica 1 a 1 en lenguaje simple, sin necesitar conocimientos técnicos.</span>
-          </li>
-          <li class="flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>30 días de asesoría continua durante todo enero para ajustar lo que necesites.</span>
-          </li>
-          <li class="flex items-start gap-2.5 text-ink-subtle">
-            <svg class="w-4 h-4 text-ink-subtle mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
-            <span>Desde febrero puedes continuar con soporte mensual opcional, sin contratos forzosos.</span>
-          </li>
-        </ul>
+        <div class="space-y-4">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-1.5">Qué necesito de ti</h4>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Logo (si tienes), lista de servicios o precios, horarios, dirección, número de WhatsApp y fotos claras (sirven tomadas con celular).
+            </p>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-1.5">Plazo de trabajo</h4>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Trabajamos durante enero. La fecha de entrega se acuerda al reservar según cuándo estén listos tus textos y fotos.
+            </p>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-1.5">Costos aparte</h4>
+            <p class="text-sm text-ink-muted leading-relaxed">
+              Dominio <strong class="text-ink font-semibold">.cl</strong> (pago anual directo en NIC Chile, siempre a tu nombre).
+            </p>
+          </div>
+        </div>
+      </div>
+    </article>
 
-        <a
-          href={waIA}
-          target="_blank"
-          rel="noopener"
-          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-ink hover:bg-slate-800 text-white font-semibold text-sm sm:text-base transition-colors"
-        >
-          <span>Consultar IA por WhatsApp</span>
-        </a>
-      </article>
+    <!-- PRUEBA VISIBLE JUNTO A LA OFERTA -->
+    <div id="trabajos" class="mt-14 scroll-mt-24">
+      <div class="max-w-2xl mb-7">
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2">Prueba visible · Sitios en línea</p>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight leading-tight">
+          Trabajos reales que puedes abrir ahora
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        {proofItems.map((item) => (
+          <article class="flex flex-col bg-surface rounded-2xl border border-line overflow-hidden shadow-xs hover:shadow-md transition-shadow">
+            <a href={item.url} target="_blank" rel="noopener" class="block aspect-[16/10] bg-canvas-alt overflow-hidden border-b border-line group">
+              <img
+                src={item.image}
+                alt={item.alt}
+                class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300 block"
+                loading="lazy"
+              />
+            </a>
+            <div class="p-5 flex flex-col flex-1">
+              <h4 class="text-lg font-bold text-ink leading-snug mb-1.5">{item.name}</h4>
+              <p class="text-sm text-ink-muted leading-relaxed mb-4 flex-1">{item.did}</p>
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-accent transition-colors"
+              >
+                <span>Abrir {item.urlLabel}</span>
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
     </div>
 
-    <p class="text-center text-sm text-ink-muted mt-7">
-      ¿No sabes cuál te conviene más?{' '}
-      <a href={waDuda} target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4">
-        Escríbeme por WhatsApp y lo revisamos en 5 minutos.
-      </a>
-    </p>
+    <!-- ALTERNATIVA SECUNDARIA: IA CON FLUJO Y COSTOS CLAROS -->
+    <div id="ia-alternativa" class="mt-14 scroll-mt-24">
+      <article class="bg-surface rounded-2xl border border-line p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-bold uppercase tracking-[0.14em] text-ink-subtle mb-2">Alternativa · Implementación de IA</p>
+          <h3 class="text-2xl font-extrabold text-ink leading-tight mb-2.5">
+            Si ya tienes web o quieres ordenar un proceso puntual con IA
+          </h3>
+          <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-5">
+            En lugar de prometer «IA para todo», elegimos <strong class="text-ink font-semibold">un flujo concreto</strong> de tu negocio y lo dejamos funcionando durante enero:
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+            <div class="rounded-xl bg-canvas-alt border border-line p-4">
+              <p class="text-sm font-bold text-ink mb-1">Flujo 1: Respuestas frecuentes</p>
+              <p class="text-xs text-ink-muted leading-relaxed">
+                Asistente configurado con tus horarios, precios, servicios y políticas para responder dudas repetidas o apoyar la atención diaria.
+              </p>
+            </div>
+            <div class="rounded-xl bg-canvas-alt border border-line p-4">
+              <p class="text-sm font-bold text-ink mb-1">Flujo 2: Borradores de cotización</p>
+              <p class="text-xs text-ink-muted leading-relaxed">
+                Plantilla asistida con IA que ordena los datos que te envía cada cliente y genera una cotización lista para revisar y mandar.
+              </p>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-ink-muted leading-relaxed">
+            <strong class="text-ink font-semibold">Ejemplo real que puedes revisar:</strong>{' '}
+            en <a href="https://endonautas.cl" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4">endonautas.cl</a> construí un asistente que responde solo con la información cargada en mi base de conocimiento.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 lg:border-l lg:border-line lg:pl-8">
+          <div class="flex items-baseline gap-2 mb-1.5">
+            <span class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight tabular-price">$179.990</span>
+            <span class="text-sm font-semibold text-ink-subtle">CLP</span>
+          </div>
+          <p class="text-sm font-semibold text-accent-dark tabular-price mb-1">
+            Reserva con $89.995 · saldo ($89.995) al finalizar en enero
+          </p>
+          <p class="text-xs text-ink-subtle mb-4">
+            Incluye diagnóstico, implementación de 1 flujo, capacitación 1 a 1 y 30 días de asesoría continua en enero. Soporte mensual opcional desde febrero.
+          </p>
+
+          <div class="rounded-xl bg-canvas-alt border border-line p-3.5 mb-5">
+            <p class="text-xs font-bold text-ink mb-1">Herramientas y costos externos</p>
+            <p class="text-xs text-ink-muted leading-relaxed">
+              Si tu caso requiere suscripciones pagas o consumo de API de terceros (p. ej. ChatGPT/OpenAI, DeepSeek, Make/n8n o WhatsApp Business API), esas cuentas van a tu nombre y se pagan aparte. Cuando el volumen es bajo, buscamos partir con opciones gratuitas o de bajo costo.
+            </p>
+          </div>
+
+          <a
+            href={waIA}
+            target="_blank"
+            rel="noopener"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-ink hover:bg-slate-800 text-white font-semibold text-sm transition-colors"
+          >
+            <span>Consultar flujo de IA por WhatsApp</span>
+          </a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
