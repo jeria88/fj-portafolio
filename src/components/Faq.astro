@@ -1,0 +1,48 @@
+---
+const faqs = [
+  {
+    q: '¿El precio de $79.990 incluye el dominio .cl?',
+    a: 'No. El dominio .cl se compra aparte directamente a tu nombre en NIC Chile para que siempre seas dueño de tu dirección. El hosting estático de tu página sí queda incluido sin costo mensual.',
+  },
+  {
+    q: '¿Cómo se reserva el cupo y hasta cuándo vale la oferta?',
+    a: 'La oferta es válida hasta el 03 de enero. Reservas transfiriendo el 50% ($39.995 en Web o $89.995 en IA) y el otro 50% se paga al final de enero.',
+  },
+  {
+    q: '¿Necesito tener fotos profesionales o textos listos?',
+    a: 'No es obligatorio. Con fotos claras desde tu celular e información básica de tus servicios, horarios y contacto te ayudo a redactar y ordenar todo para que se vea profesional.',
+  },
+  {
+    q: '¿Qué pasa después de enero con la asesoría de IA?',
+    a: 'No hay amarras ni cobros sorpresa. Durante todo enero tienes 30 días de asesoría continua. Al terminar el mes decides si seguimos con un soporte mensual acordado o si ya quedas funcionando solo.',
+  },
+  {
+    q: '¿Atiendes solo en Temuco o también en otras ciudades?',
+    a: 'Podemos reunirnos o coordinar directamente en Temuco, y también trabajo por WhatsApp y videollamada con negocios de cualquier ciudad de Chile.',
+  },
+];
+---
+<section id="preguntas" class="py-16 sm:py-20 px-5 sm:px-6 bg-canvas-alt border-y border-line">
+  <div class="max-w-3xl mx-auto">
+    <div class="mb-8 sm:mb-10">
+      <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Preguntas frecuentes</p>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight">
+        Dudas comunes antes de reservar
+      </h2>
+    </div>
+
+    <div class="space-y-3">
+      {faqs.map((item) => (
+        <details class="group bg-surface rounded-xl border border-line px-5 py-4">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-ink text-sm sm:text-base leading-snug">
+            <span>{item.q}</span>
+            <svg class="faq-chevron w-5 h-5 text-ink-subtle shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm text-ink-muted leading-relaxed">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

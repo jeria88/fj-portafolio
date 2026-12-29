@@ -1,105 +1,57 @@
 ---
+const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20reservar%20un%20cupo%20de%20la%20oferta%20de%20enero.';
 ---
-<!-- ============================================================
-     CONTACT — Crimson samurai glow + download CV + social links
-     ============================================================ -->
-<section id="contacto" class="relative py-28 px-6 bg-slate-950 overflow-hidden">
+<section id="contacto" class="py-16 sm:py-20 px-5 sm:px-6">
+  <div class="max-w-3xl mx-auto text-center bg-surface rounded-3xl border border-line p-8 sm:p-12 shadow-sm">
+    <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-3">Hasta el 03 de enero</p>
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-4">
+      Asegura tu cupo de enero hoy
+    </h2>
+    <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-7 max-w-xl mx-auto">
+      Escríbeme por WhatsApp indicando si buscas <strong class="text-ink font-semibold">Página Web ($79.990)</strong> o <strong class="text-ink font-semibold">IA para tu negocio ($179.990)</strong>. Reservas con 50% por transferencia y pagas el saldo al final de enero.
+    </p>
 
-  <!-- Fondo: resplandor carmesí -->
-  <div class="absolute top-0 right-0 w-[600px] h-[600px] opacity-[0.06] pointer-events-none"
-       style="background: radial-gradient(ellipse, #22d3ee 0%, transparent 70%); transform: translate(30%, -30%);">
-  </div>
-  <div class="absolute bottom-0 left-0 w-[400px] h-[400px] opacity-[0.04] pointer-events-none"
-       style="background: radial-gradient(ellipse, #22d3ee 0%, transparent 70%); transform: translate(-30%, 30%);">
-  </div>
+    <a
+      href={waUrl}
+      target="_blank"
+      rel="noopener"
+      class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-wa hover:bg-wa-hover text-white font-bold text-base sm:text-lg transition-colors shadow-sm"
+    >
+      <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+      </svg>
+      <span>Escribir al +56 9 3871 3033</span>
+    </a>
 
-  <div class="max-w-4xl mx-auto text-center relative z-10">
-
-    <div class="contact-content aos-init">
-      <span class="font-mono text-xs text-crimson tracking-[0.3em] uppercase mb-6 block">— Contacto</span>
-
-      <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
-        ¿Tu producto de salud necesita un engineer<br/>
-        <span class="text-transparent bg-clip-text"
-              style="background-image: linear-gradient(135deg, #22d3ee, #3b82f6); -webkit-background-clip: text;">
-          que entienda a los usuarios?
-        </span>
-      </h2>
-
-      <p class="text-slate-400 text-lg max-w-2xl mx-auto mb-12 leading-relaxed font-light">
-        Si estás construyendo en salud digital, bienestar organizacional, psicometría o cualquier producto donde entender al usuario no es un bonus, sino el núcleo del diseño — hablemos. También si necesitas escalar infraestructura o integrar IA en un sistema que no puede fallar.
-      </p>
-
-      <!-- CTAs -->
-      <div class="flex flex-col sm:flex-row justify-center gap-4 mb-16">
-        <a href="https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20conversar%20sobre%20una%20posible%20colaboraci%C3%B3n." target="_blank" rel="noopener"
-           class="px-8 py-4 bg-cyan-electric hover:bg-cyan-600 text-slate-900 font-semibold rounded transition-all duration-200 flex items-center justify-center gap-2.5 shadow-[0_0_20px_rgba(34,211,238,0.4)]">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          Agendar una conversación
-        </a>
-        <a href="/Curriculum_vitae_original.pdf" target="_blank" rel="noopener"
-           class="px-8 py-4 border border-slate-600 text-slate-300 font-medium rounded hover:border-cyan-electric hover:text-cyan-electric transition-all duration-200 flex items-center justify-center gap-2.5">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>
-          </svg>
-          Descargar CV
-        </a>
-      </div>
-
-      <!-- Separador Samurai -->
-      <div class="samurai-line max-w-xs mx-auto mb-12"></div>
-
-      <!-- Social links -->
-      <div class="flex justify-center gap-8 mb-16">
-        <a href="https://www.linkedin.com/in/francojeria/" target="_blank" rel="noopener"
-           class="group flex flex-col items-center gap-2 text-slate-500 hover:text-white transition-colors">
-          <div class="w-12 h-12 border border-slate-700 rounded-xl flex items-center justify-center group-hover:border-cyan-electric group-hover:bg-cyan-electric/10 transition-all duration-200">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-              <rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>
-            </svg>
-          </div>
-          <span class="font-mono text-xs">LinkedIn</span>
-        </a>
-        <a href="https://github.com/jeria88" target="_blank" rel="noopener"
-           class="group flex flex-col items-center gap-2 text-slate-500 hover:text-white transition-colors">
-          <div class="w-12 h-12 border border-slate-700 rounded-xl flex items-center justify-center group-hover:border-zen-matcha group-hover:bg-zen-matcha/10 transition-all duration-200">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-              <path d="M9 18c-4.51 2-5-2-7-2"/>
-            </svg>
-          </div>
-          <span class="font-mono text-xs">GitHub</span>
-        </a>
-        <a href="https://endonautas.cl" target="_blank" rel="noopener"
-           class="group flex flex-col items-center gap-2 text-slate-500 hover:text-white transition-colors">
-          <div class="w-12 h-12 border border-slate-700 rounded-xl flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition-all duration-200">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
-            </svg>
-          </div>
-          <span class="font-mono text-xs">Endonautas</span>
-        </a>
-
-      </div>
-
-      <!-- Footer micro -->
-      <p class="font-mono text-xs text-slate-700">
-        © 2026 Franco Jeria Castro · Temuco, Chile · Built with Astro + GSAP · Hosted on Cloudflare Pages
-      </p>
-    </div>
+    <p class="text-xs text-ink-subtle mt-4">
+      Respuesta directa de Franco Jeria · Temuco, Chile
+    </p>
   </div>
 </section>
 
-<script>
-  import gsap from 'gsap';
-  import { ScrollTrigger } from 'gsap/ScrollTrigger';
-  gsap.registerPlugin(ScrollTrigger);
+<footer class="border-t border-line bg-canvas-alt px-5 sm:px-6 pt-8 pb-24 md:pb-8">
+  <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-subtle">
+    <p>© 2026 Franco Jeria Castro · Temuco, Chile</p>
+    <div class="flex flex-wrap items-center justify-center gap-5">
+      <a href="/perfil" class="hover:text-ink transition-colors">Perfil técnico y CV</a>
+      <a href="/Curriculum_vitae_original.pdf" target="_blank" rel="noopener" class="hover:text-ink transition-colors">Descargar CV</a>
+      <a href="https://github.com/jeria88" target="_blank" rel="noopener" class="hover:text-ink transition-colors">GitHub</a>
+    </div>
+  </div>
+</footer>
 
-  gsap.to('.contact-content', {
-    scrollTrigger: { trigger: '#contacto', start: 'top 75%' },
-    y: 0, opacity: 1, duration: 1.2, ease: 'power3.out'
-  });
-</script>
+<!-- Barra fija solo móvil -->
+<div class="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-line bg-surface/95 backdrop-blur-md px-4 py-2.5 flex items-center justify-between gap-3">
+  <div class="leading-tight">
+    <p class="text-xs font-bold text-ink">Oferta hasta 03 ene</p>
+    <p class="text-[11px] text-ink-subtle tabular-price">Web $79.990 · IA $179.990</p>
+  </div>
+  <a
+    href={waUrl}
+    target="_blank"
+    rel="noopener"
+    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-wa hover:bg-wa-hover text-white text-xs font-bold shrink-0"
+  >
+    <span>WhatsApp</span>
+  </a>
+</div>

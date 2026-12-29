@@ -1,0 +1,173 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20perfil%20t%C3%A9cnico%20y%20me%20interesa%20conversar%20sobre%20una%20colaboraci%C3%B3n.';
+
+const techGroups = [
+  { label: 'Backend', items: ['Python', 'Django', 'FastAPI', 'PostgreSQL', 'Celery'] },
+  { label: 'Frontend', items: ['Astro', 'React', 'TypeScript', 'Three.js', 'Tailwind CSS'] },
+  { label: 'Cloud y arquitectura', items: ['Cloudflare Pages / Workers', 'Oracle Cloud (ARM64)', 'Arquitectura multi-tenant', 'CI/CD', 'Observabilidad'] },
+  { label: 'IA y datos', items: ['RAG', 'Orquestación de LLMs', 'Bases de datos vectoriales', 'Pipelines de contenido'] },
+  { label: 'Dominio', items: ['Psicometría aplicada', 'UX para salud mental', 'Diseño de experiencias digitales', 'Bienestar organizacional'] },
+];
+
+const projects = [
+  {
+    name: 'Endonautas',
+    role: 'Producto propio · Plataforma B2C con IA',
+    url: 'https://endonautas.cl',
+    label: 'endonautas.cl',
+    image: '/img/endonautas/espejo.webp',
+    summary: 'Plataforma de autoconocimiento nacida de mi libro y 8 años de práctica terapéutica. Integra tests psicométricos, perfiles interactivos y conversaciones guiadas con RAG sobre LLMs. Herramienta de reflexión personal, no diagnóstico clínico.',
+    stack: ['Django 6', 'DeepSeek RAG', 'Three.js', 'Astro', 'PostgreSQL', 'PWA'],
+  },
+  {
+    name: 'AMUN Arquitectura',
+    role: 'Sitio comercial · Normativa y trámites municipales',
+    url: 'https://amunarquitectura.cl',
+    label: 'amunarquitectura.cl',
+    image: '/img/projects/amun-desktop.webp',
+    summary: 'Sitio de producción para consultora de arquitectura y tramitación DOM en el sur de Chile. Enfoque en claridad comercial, jerarquía visual editorial y rendimiento móvil en Cloudflare Pages.',
+    stack: ['HTML / CSS / JS', 'SVG animado', 'WebP optimizado', 'Cloudflare Pages'],
+  },
+  {
+    name: 'ARQit',
+    role: 'Sitio corporativo · Arquitectura e ingeniería',
+    url: 'https://arqit.eead.cl',
+    label: 'arqit.eead.cl',
+    image: '/img/projects/arqit-desktop.webp',
+    summary: 'Presencia web para estudios de arquitectura e ingeniería, con énfasis en portafolios limpios, navegación rápida y diseño adaptable.',
+    stack: ['Astro', 'Tailwind CSS', 'GSAP', 'Diseño UX/UI'],
+  },
+];
+---
+
+<Layout
+  title="Franco Jeria Castro — Perfil técnico y CV"
+  description="Fullstack & AI Engineer en Temuco, Chile. Proyectos en producción: Endonautas, AMUN Arquitectura y ARQit."
+>
+  <header class="border-b border-line bg-canvas sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-accent transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        <span>Volver a la oferta comercial</span>
+      </a>
+      <a
+        href="/Curriculum_vitae_original.pdf"
+        target="_blank"
+        rel="noopener"
+        class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-line bg-surface hover:border-accent text-xs sm:text-sm font-semibold text-ink transition-colors"
+      >
+        <span>Descargar CV</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-5 sm:px-6 py-12 sm:py-16 space-y-16">
+    <!-- Presentación -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-8">
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Perfil técnico · Temuco, Chile</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-ink tracking-tight leading-tight mb-4">
+          Franco Jeria Castro
+        </h1>
+        <p class="text-lg font-medium text-ink-muted mb-4">
+          Fullstack &amp; AI Engineer · 8 años en salud integrativa
+        </p>
+        <p class="text-base text-ink-muted leading-relaxed mb-6">
+          Construyo aplicaciones web, sitios comerciales y sistemas con inteligencia artificial en producción. Mi experiencia previa con personas en contextos de salud aporta criterio práctico de diseño, adherencia y claridad de producto antes de escribir la primera línea de código.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href={waUrl} target="_blank" rel="noopener" class="px-5 py-2.5 rounded-lg bg-wa hover:bg-wa-hover text-white text-sm font-semibold transition-colors">
+            Contactar por WhatsApp
+          </a>
+          <a href="/Curriculum_vitae_original.pdf" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-lg bg-surface hover:bg-canvas-alt border border-line text-ink text-sm font-semibold transition-colors">
+            Descargar CV (PDF)
+          </a>
+          <a href="https://github.com/jeria88" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-lg bg-surface hover:bg-canvas-alt border border-line text-ink text-sm font-semibold transition-colors">
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="md:col-span-4 flex justify-center md:justify-end">
+        <img
+          src="/img/franco/franco.jpeg"
+          alt="Franco Jeria Castro"
+          class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl object-cover object-top border border-line shadow-sm"
+        />
+      </div>
+    </section>
+
+    <!-- Proyectos técnicos -->
+    <section>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight mb-6">Proyectos en producción</h2>
+      <div class="space-y-6">
+        {projects.map((p) => (
+          <article class="grid grid-cols-1 md:grid-cols-12 gap-6 bg-surface rounded-2xl border border-line p-5 sm:p-6 items-center">
+            <div class="md:col-span-5">
+              <a href={p.url} target="_blank" rel="noopener" class="block aspect-[16/10] rounded-xl overflow-hidden border border-line bg-canvas-alt">
+                <img src={p.image} alt={p.name} class="w-full h-full object-cover object-top block" loading="lazy" />
+              </a>
+            </div>
+            <div class="md:col-span-7">
+              <p class="text-xs font-semibold text-accent mb-1">{p.role}</p>
+              <h3 class="text-xl font-bold text-ink mb-2">{p.name}</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-4">{p.summary}</p>
+              <div class="flex flex-wrap gap-1.5 mb-4">
+                {p.stack.map((t) => (
+                  <span class="px-2.5 py-1 rounded-md bg-canvas-alt border border-line text-xs font-medium text-ink-muted">{t}</span>
+                ))}
+              </div>
+              <a href={p.url} target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-accent transition-colors">
+                <span>{p.label}</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight mb-6">Stack y dominio</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {techGroups.map((g) => (
+          <div class="bg-surface rounded-2xl border border-line p-5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-accent mb-3">{g.label}</h3>
+            <ul class="flex flex-wrap gap-2">
+              {g.items.map((item) => (
+                <li class="px-2.5 py-1 rounded-md bg-canvas-alt text-xs font-medium text-ink">{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Libro y certificados -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+      <div class="md:col-span-6 flex items-center gap-5 bg-surface rounded-2xl border border-line p-5">
+        <img src="/img/franco/epic-ebook.webp" alt="Endonáutica: Teoría del Autoconocimiento" class="w-20 rounded-lg border border-line shrink-0 block" loading="lazy" />
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-accent mb-1">Autor publicado · 2023</p>
+          <p class="font-bold text-ink text-sm sm:text-base leading-snug mb-1">Endonáutica: Teoría del Autoconocimiento</p>
+          <p class="text-xs text-ink-subtle">Amazon.com · ISBN 9798385663965</p>
+        </div>
+      </div>
+      <div class="md:col-span-6 bg-surface rounded-2xl border border-line p-5 flex flex-col justify-center gap-2.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-accent mb-1">Credenciales y certificados</p>
+        <a href="/docs/ef_set_certificate.pdf" target="_blank" rel="noopener" class="text-sm font-medium text-ink hover:text-accent transition-colors">↗ C1 English (EF SET Certificate)</a>
+        <a href="/docs/certificado_sence.pdf" target="_blank" rel="noopener" class="text-sm font-medium text-ink hover:text-accent transition-colors">↗ Fullstack Python SENCE</a>
+        <a href="/docs/titulo.pdf" target="_blank" rel="noopener" class="text-sm font-medium text-ink hover:text-accent transition-colors">↗ Terapeuta en Salud Integrativa</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line bg-canvas-alt px-5 sm:px-6 py-8">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-subtle">
+      <p>© 2026 Franco Jeria Castro · Temuco, Chile</p>
+      <a href="/" class="hover:text-ink transition-colors">Volver a la oferta de enero</a>
+    </div>
+  </footer>
+</Layout>

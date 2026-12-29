@@ -1,0 +1,147 @@
+---
+const waWeb = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20quiero%20reservar%20un%20cupo%20de%20P%C3%A1gina%20Web%20(%2479.990)%20para%20enero.';
+const waIA = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20me%20interesa%20la%20implementaci%C3%B3n%20de%20IA%20para%20mi%20negocio%20(%24179.990)%20con%20asesor%C3%ADa%20en%20enero.';
+const waDuda = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20tengo%20una%20consulta%20r%C3%A1pida%20sobre%20la%20oferta%20de%20enero.';
+---
+<section id="oferta" class="py-16 sm:py-20 px-5 sm:px-6 bg-canvas-alt border-y border-line">
+  <div class="max-w-6xl mx-auto">
+    <div class="max-w-2xl mb-10 sm:mb-12">
+      <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Oferta fin de año · Vence el 03 de enero</p>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-3">
+        Dos opciones claras, precios de lanzamiento
+      </h2>
+      <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
+        Abro cupos de enero a valor promocional para trabajar directo con negocios locales. Desde febrero aplican tarifas regulares.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+      <!-- Tarjeta Web -->
+      <article class="flex flex-col bg-surface rounded-2xl border-2 border-accent p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="px-3 py-1 rounded-full bg-accent-soft text-accent-dark text-xs font-bold uppercase tracking-wide">
+            Solo 5 cupos · Enero
+          </span>
+          <span class="text-xs font-semibold text-ink-subtle">Válido hasta 03 ene</span>
+        </div>
+
+        <h3 class="text-2xl font-extrabold text-ink leading-snug mb-2">
+          Página web para tu negocio
+        </h3>
+        <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-5">
+          Ideal para locales, consultas, oficios y pymes que necesitan verse profesionales y recibir clientes por WhatsApp.
+        </p>
+
+        <div class="pb-5 mb-5 border-b border-line">
+          <div class="flex items-baseline gap-2">
+            <span class="text-4xl sm:text-[42px] font-extrabold text-ink tracking-tight tabular-price">$79.990</span>
+            <span class="text-sm font-semibold text-ink-subtle">CLP</span>
+          </div>
+          <p class="text-sm text-accent-dark font-semibold mt-1.5 tabular-price">
+            Reserva con 50% ($39.995) · Saldo al final de enero
+          </p>
+          <p class="text-xs text-ink-subtle mt-1">Pago por transferencia bancaria</p>
+        </div>
+
+        <ul class="space-y-2.5 text-sm text-ink-muted mb-6 flex-1">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Página completa de hasta 5 secciones (servicios, fotos, ubicación y contacto).</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Diseño rápido y adaptable a celular, computador y tablet.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Botón directo a tu WhatsApp, horarios y enlace a mapa.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>1 ronda de ajustes y publicación en enero con hosting estático gratuito.</span>
+          </li>
+          <li class="flex items-start gap-2.5 text-ink-subtle">
+            <svg class="w-4 h-4 text-ink-subtle mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+            <span>Dominio <strong class="font-semibold text-ink-muted">.cl</strong> aparte (se compra a tu nombre en NIC Chile).</span>
+          </li>
+        </ul>
+
+        <a
+          href={waWeb}
+          target="_blank"
+          rel="noopener"
+          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-wa hover:bg-wa-hover text-white font-semibold text-sm sm:text-base transition-colors"
+        >
+          <span>Reservar cupo Web por WhatsApp</span>
+        </a>
+      </article>
+
+      <!-- Tarjeta IA -->
+      <article class="flex flex-col bg-surface rounded-2xl border border-line p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="px-3 py-1 rounded-full bg-canvas-alt text-ink text-xs font-bold uppercase tracking-wide border border-line">
+            Incluye 30 días de asesoría
+          </span>
+          <span class="text-xs font-semibold text-ink-subtle">Válido hasta 03 ene</span>
+        </div>
+
+        <h3 class="text-2xl font-extrabold text-ink leading-snug mb-2">
+          IA aplicada a tu negocio
+        </h3>
+        <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-5">
+          Para negocios que quieren usar inteligencia artificial en tareas concretas y ahorrar horas cada semana durante enero.
+        </p>
+
+        <div class="pb-5 mb-5 border-b border-line">
+          <div class="flex items-baseline gap-2">
+            <span class="text-4xl sm:text-[42px] font-extrabold text-ink tracking-tight tabular-price">$179.990</span>
+            <span class="text-sm font-semibold text-ink-subtle">CLP</span>
+          </div>
+          <p class="text-sm text-accent-dark font-semibold mt-1.5 tabular-price">
+            Reserva con 50% ($89.995) · Saldo al final de enero
+          </p>
+          <p class="text-xs text-ink-subtle mt-1">Pago por transferencia bancaria</p>
+        </div>
+
+        <ul class="space-y-2.5 text-sm text-ink-muted mb-6 flex-1">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Diagnóstico inicial de tu negocio para detectar dónde la IA sí te ahorra tiempo o dinero.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Implementación práctica: respuestas frecuentes, cotizaciones, textos o flujos internos según tu rubro.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Capacitación práctica 1 a 1 en lenguaje simple, sin necesitar conocimientos técnicos.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>30 días de asesoría continua durante todo enero para ajustar lo que necesites.</span>
+          </li>
+          <li class="flex items-start gap-2.5 text-ink-subtle">
+            <svg class="w-4 h-4 text-ink-subtle mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+            <span>Desde febrero puedes continuar con soporte mensual opcional, sin contratos forzosos.</span>
+          </li>
+        </ul>
+
+        <a
+          href={waIA}
+          target="_blank"
+          rel="noopener"
+          class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-ink hover:bg-slate-800 text-white font-semibold text-sm sm:text-base transition-colors"
+        >
+          <span>Consultar IA por WhatsApp</span>
+        </a>
+      </article>
+    </div>
+
+    <p class="text-center text-sm text-ink-muted mt-7">
+      ¿No sabes cuál te conviene más?{' '}
+      <a href={waDuda} target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4">
+        Escríbeme por WhatsApp y lo revisamos en 5 minutos.
+      </a>
+    </p>
+  </div>
+</section>

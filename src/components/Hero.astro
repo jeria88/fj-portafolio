@@ -1,181 +1,87 @@
 ---
+const waUrl = 'https://wa.me/56938713033?text=Hola%20Franco%2C%20vi%20tu%20volante%20y%20quiero%20consultar%20por%20un%20cupo%20de%20la%20oferta%20de%20enero.';
 ---
-<!-- =====================================================
-     HERO — Stars CSS bg + mask-image + GSAP entry
-     ===================================================== -->
-<section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-slate-950">
-
-  <!-- FONDO PRINCIPAL: Gradiente oscuro y estrellas CSS expandidas para rotación -->
-  <div class="absolute inset-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-indigo-950/20 via-slate-950 to-slate-950 pointer-events-none"></div>
-  <div class="absolute inset-0 overflow-hidden pointer-events-none">
-    <div class="stars-layer-1 absolute w-[200vw] h-[200vh] -left-[50vw] -top-[50vh] opacity-50"></div>
-    <div class="stars-layer-2 absolute w-[200vw] h-[200vh] -left-[50vw] -top-[50vh] opacity-40"></div>
-    <div class="stars-layer-3 absolute w-[200vw] h-[200vh] -left-[50vw] -top-[50vh] opacity-30"></div>
-  </div>
-
-  <!-- Contenedor Principal (Grid 2 columnas) -->
-  <div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center min-h-[80vh] pt-20 pb-10">
-
-    {/* COLUMNA IZQUIERDA: Imagen integrada */}
-    <div class="hero-el opacity-0 relative order-1 lg:order-1 w-full h-[40vh] sm:h-[50vh] lg:h-[70vh] min-h-[350px]">
-      
-      {/* CONTENEDOR DE LA IMAGEN con mask-image reducida a la mitad (ahora +50% y +30%) y posicionada */}
-      <div class="absolute image-mask-container" style="width: clamp(292px, 48.75vmin, 488px); height: clamp(292px, 48.75vmin, 488px); bottom: 20%; left: -20%;">
-        
-        {/* Capa de ajuste de color */}
-        <div class="absolute inset-0 bg-indigo-900/20 mix-blend-overlay z-10 pointer-events-none rounded-full"></div>
-        
-        <img id="hero-img-layer"
-          src="/img/franco/stars-clean.png" 
-          alt="Franco Jeria" 
-          class="w-full h-full object-cover object-center z-0"
-          loading="eager"
-        />
-        
-        {/* Overlay de gradiente interno */}
-        <div class="absolute inset-0 shadow-[inset_0_0_80px_40px_rgba(2,6,23,1)] pointer-events-none z-20"></div>
-      </div>
-    </div>
-
-    {/* COLUMNA DERECHA: Contenido de Texto */}
-    <div class="flex flex-col justify-center order-2 lg:order-2 text-center lg:text-right lg:items-end z-20">
-      
-      <!-- Badge superior -->
-      <div class="hero-el opacity-0 translate-y-6 mb-8 inline-flex items-center gap-2.5 px-4 py-2 mx-auto lg:mx-0 rounded-full border border-slate-600/40 bg-slate-900/50 backdrop-blur-sm self-center lg:self-end">
-        <span class="w-2 h-2 rounded-full bg-zen-matcha animate-pulse"></span>
-        <span class="font-mono text-xs text-slate-400 tracking-widest uppercase">Disponible · Abierto a Health Tech & Colaboraciones</span>
+<section id="inicio" class="pt-10 pb-14 sm:pt-16 sm:pb-20 px-5 sm:px-6">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+    <div class="lg:col-span-7">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-soft border border-accent/20 text-accent-dark text-xs sm:text-sm font-semibold mb-5">
+        <span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+        <span>Oferta de lanzamiento · Hasta el 03 de enero</span>
       </div>
 
-      <h1 class="hero-el opacity-0 translate-y-8 text-5xl md:text-7xl font-bold text-white leading-none tracking-tight mb-4">
-        Franco Jeria
+      <h1 class="text-4xl sm:text-5xl lg:text-[56px] font-extrabold text-ink tracking-tight leading-[1.08] mb-5">
+        Tu página web o IA para tu negocio, listo en enero.
       </h1>
-      
-      <p class="hero-el opacity-0 translate-y-8 text-2xl md:text-4xl font-light text-transparent bg-clip-text mb-6 drop-shadow-sm" style="background-image: linear-gradient(135deg, #22d3ee 0%, #86efac 100%); -webkit-background-clip: text;">
-        Fullstack & AI Engineer <span class="block text-xl md:text-2xl text-slate-400 mt-2 font-light">| Especialización en Health Tech & Bienestar</span>
+
+      <p class="text-lg sm:text-xl text-ink-muted leading-relaxed max-w-2xl mb-7">
+        Creo páginas web rápidas y claras para negocios reales, e implemento inteligencia artificial práctica para ahorrar tiempo y responder mejor. Atención directa en Temuco, sin tecnicismos.
       </p>
-      
-      <p class="hero-el opacity-0 translate-y-8 text-lg sm:text-xl text-slate-400 mb-10 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
-        Construyo sistemas que funcionan porque entiendo a las personas que los van a usar. 8 años como terapeuta más arquitecturas SaaS en producción: el perfil que traduce problemas humanos complejos en software que no colapsa cuando más se necesita.
-      </p>
-      
-      {/* Botones CTA */}
-      <div class="hero-el opacity-0 translate-y-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-end">
-        <a href="#proyectos" class="inline-flex justify-center items-center px-8 py-3.5 text-sm font-semibold text-obsidian bg-white hover:bg-cyan-electric rounded transition-all duration-300">
-          Ver sistemas en producción
-          <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+
+      <div class="flex flex-col sm:flex-row gap-3.5 mb-7">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-wa hover:bg-wa-hover text-white font-semibold text-base transition-colors shadow-sm"
+        >
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.76 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+          </svg>
+          <span>Reservar cupo por WhatsApp</span>
         </a>
-        <a href="/Curriculum_vitae_original.pdf" target="_blank" rel="noopener" class="inline-flex justify-center items-center px-8 py-3.5 text-sm font-medium text-slate-300 hover:text-white border border-slate-600 hover:border-cyan-electric rounded transition-all duration-300">
-          Descargar CV
+
+        <a
+          href="#oferta"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-surface hover:bg-canvas-alt text-ink font-semibold text-base border border-line transition-colors"
+        >
+          <span>Ver precios de lanzamiento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+          </svg>
         </a>
       </div>
+
+      <dl class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-muted">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <dt class="sr-only">Reserva</dt>
+          <dd>50% al reservar (transferencia)</dd>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <dt class="sr-only">Cierre</dt>
+          <dd>Saldo al final de enero</dd>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <dt class="sr-only">Ubicación</dt>
+          <dd>Temuco y atención remota</dd>
+        </div>
+      </dl>
     </div>
 
-  </div>
-
-  <!-- Scroll indicator -->
-  <div class="hero-el opacity-0 absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-20">
-    <span class="text-xs text-slate-600 font-mono tracking-widest uppercase">Scroll</span>
-    <div class="w-px h-12 bg-gradient-to-b from-slate-600 to-transparent"></div>
+    <div class="lg:col-span-5">
+      <div class="relative max-w-sm mx-auto lg:ml-auto lg:mr-0">
+        <div class="rounded-2xl overflow-hidden border border-line bg-surface shadow-lg shadow-slate-900/5">
+          <img
+            src="/img/franco/franco.jpeg"
+            alt="Franco Jeria Castro, desarrollador web y consultor de IA en Temuco"
+            class="w-full aspect-[4/4.2] object-cover object-top block"
+            width="600"
+            height="630"
+            loading="eager"
+          />
+          <div class="p-4 flex items-center justify-between gap-3 border-t border-line bg-surface">
+            <div>
+              <p class="text-sm font-bold text-ink leading-tight">Franco Jeria Castro</p>
+              <p class="text-xs text-ink-subtle mt-0.5">Desarrollo web e IA · Temuco, Chile</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-md bg-accent-soft text-accent-dark text-xs font-semibold shrink-0">
+              +56 9 3871 3033
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
-
-<style>
-  /* MASK-IMAGE PARA BORRAR BORDES */
-  .image-mask-container {
-    -webkit-mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 70%);
-    mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 70%);
-  }
-
-  /* ESTRELLAS PROCEDURALES CSS */
-  .stars-layer-1 {
-    background-image: 
-      radial-gradient(1px 1px at 20px 30px, #eee, rgba(0,0,0,0)),
-      radial-gradient(1px 1px at 40px 70px, #fff, rgba(0,0,0,0)),
-      radial-gradient(1.5px 1.5px at 50px 160px, #ddd, rgba(0,0,0,0)),
-      radial-gradient(1px 1px at 90px 40px, #fff, rgba(0,0,0,0)),
-      radial-gradient(2px 2px at 130px 80px, #fff, rgba(0,0,0,0)),
-      radial-gradient(1.5px 1.5px at 160px 120px, #ddd, rgba(0,0,0,0));
-    background-repeat: repeat;
-    background-size: 200px 200px;
-    animation: twinkle 4s infinite alternate;
-  }
-  .stars-layer-2 {
-    background-image: 
-      radial-gradient(1px 1px at 10px 10px, #fff, rgba(0,0,0,0)),
-      radial-gradient(1.5px 1.5px at 150px 150px, #eee, rgba(0,0,0,0)),
-      radial-gradient(2px 2px at 60px 170px, #fff, rgba(0,0,0,0)),
-      radial-gradient(1px 1px at 175px 40px, #ddd, rgba(0,0,0,0)),
-      radial-gradient(1.5px 1.5px at 190px 90px, #fff, rgba(0,0,0,0));
-    background-repeat: repeat;
-    background-size: 300px 300px;
-    animation: twinkle 5s infinite alternate-reverse;
-  }
-  .stars-layer-3 {
-    background-image: 
-      radial-gradient(2px 2px at 50px 50px, #fff, rgba(0,0,0,0)),
-      radial-gradient(1px 1px at 250px 200px, #eee, rgba(0,0,0,0)),
-      radial-gradient(1.5px 1.5px at 100px 300px, #fff, rgba(0,0,0,0)),
-      radial-gradient(2.5px 2.5px at 300px 100px, #ddd, rgba(0,0,0,0));
-    background-repeat: repeat;
-    background-size: 400px 400px;
-    animation: twinkle 6s infinite alternate;
-  }
-
-  @keyframes twinkle {
-    0% { opacity: 0.5; }
-    100% { opacity: 1; }
-  }
-</style>
-
-<script>
-  import gsap from 'gsap';
-  import { ScrollTrigger } from 'gsap/ScrollTrigger';
-  gsap.registerPlugin(ScrollTrigger);
-
-  // ─── Entrada animada con stagger ────────────────────────────
-  gsap.to('.hero-el', {
-    y: 0,
-    opacity: 1,
-    duration: 1.1,
-    stagger: 0.15,
-    ease: 'power3.out',
-    delay: 0.1,
-  });
-
-  // Parallax imagen
-  const imgLayer = document.getElementById('hero-img-layer');
-  if (imgLayer) {
-    gsap.to(imgLayer, {
-      yPercent: 15,
-      ease: 'none',
-      scrollTrigger: {
-        trigger: '#inicio',
-        start: 'top top',
-        end: 'bottom top',
-        scrub: true,
-      }
-    });
-  }
-
-  // Animación de rotación constante 360° para las estrellas
-  gsap.to('.stars-layer-1', { rotation: 360, duration: 160, repeat: -1, ease: 'none' });
-  gsap.to('.stars-layer-2', { rotation: -360, duration: 220, repeat: -1, ease: 'none' });
-  gsap.to('.stars-layer-3', { rotation: 360, duration: 300, repeat: -1, ease: 'none' });
-
-  // Efecto Parallax extra (estela/movimiento) con el scroll en las capas
-  gsap.to('.stars-layer-1', {
-    yPercent: 15,
-    ease: 'none',
-    scrollTrigger: { trigger: '#inicio', start: 'top top', end: 'bottom top', scrub: 1 }
-  });
-  gsap.to('.stars-layer-2', {
-    yPercent: 25,
-    ease: 'none',
-    scrollTrigger: { trigger: '#inicio', start: 'top top', end: 'bottom top', scrub: 1.5 }
-  });
-  gsap.to('.stars-layer-3', {
-    yPercent: 35,
-    ease: 'none',
-    scrollTrigger: { trigger: '#inicio', start: 'top top', end: 'bottom top', scrub: 2 }
-  });
-</script>
