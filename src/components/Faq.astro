@@ -10,11 +10,11 @@ const faqs = [
   },
   {
     q: '¿Cómo se paga y qué queda fuera de los $79.990?',
-    a: 'Reservas antes del 03 de enero transfiriendo $39.995 y pagas el saldo de $39.995 al finalizar el trabajo en enero. El hosting estático queda incluido sin costo mensual; solo el dominio .cl se paga aparte directamente a tu nombre en NIC Chile.',
+    a: 'La oferta de $79.990 aplica hasta el 03 de enero (luego el valor normal es $159.990). Reservas transfiriendo $39.995 y pagas el saldo de $39.995 al finalizar el trabajo en enero. El hosting estático queda incluido sin costo mensual; solo el dominio .cl se paga aparte directamente a tu nombre en NIC Chile.',
   },
   {
     q: '¿En qué consiste la alternativa de IA ($179.990) y qué costos externos tiene?',
-    a: 'Conectamos un agente de IA a tu negocio a través de tu página web (leads, CRM o el método que prefieras), usando tus propias credenciales y herramientas de consola (CLIs). Te enseño a operarlo y ajustarlo por ti mismo, e incluye 30 días de asesoría continua en enero. Las suscripciones o APIs pagas de terceros (p. ej. OpenAI, DeepSeek, CRM o cloud) quedan en tus cuentas y se pagan aparte; desde febrero el soporte mensual es opcional.',
+    a: 'Oferta de lanzamiento hasta el 03 de enero (valor normal $399.990). Conectamos un agente de IA a tu negocio a través de tu página web (leads, CRM o el método que prefieras), usando tus propias credenciales y herramientas de consola (CLIs). Te enseño a operarlo y ajustarlo por ti mismo, e incluye 30 días de asesoría continua en enero. Las suscripciones o APIs pagas de terceros (p. ej. OpenAI, DeepSeek, CRM o cloud) quedan en tus cuentas y se pagan aparte; desde febrero el soporte mensual es opcional.',
   },
   {
     q: '¿Atiendes solo en Temuco o también en otras ciudades?',
@@ -22,21 +22,25 @@ const faqs = [
   },
 ];
 ---
-<section id="preguntas" class="py-16 sm:py-20 px-5 sm:px-6">
+<section id="preguntas" class="py-16 sm:py-22 px-5 sm:px-6">
   <div class="max-w-3xl mx-auto">
-    <div class="mb-8 sm:mb-10">
+    <div class="mb-8 sm:mb-10 reveal">
       <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Preguntas frecuentes</p>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-[-0.02em] leading-tight mb-3">
         Detalles claros antes de reservar
       </h2>
+      <div class="reveal-rule h-[2px] w-16 bg-accent/80 rounded-full" aria-hidden="true"></div>
     </div>
 
     <div class="space-y-3">
-      {faqs.map((item) => (
-        <details class="group bg-surface rounded-xl border border-line px-5 py-4">
+      {faqs.map((item, idx) => (
+        <details
+          style={`--i: ${idx};`}
+          class="reveal faq-item group bg-surface rounded-xl border border-line px-5 py-4"
+        >
           <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-ink text-sm sm:text-base leading-snug">
             <span>{item.q}</span>
-            <svg class="faq-chevron w-5 h-5 text-ink-subtle shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="faq-chevron w-5 h-5 text-ink-subtle shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m6 9 6 6 6-6"/>
             </svg>
           </summary>

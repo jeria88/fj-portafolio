@@ -1,20 +1,26 @@
 ---
 ---
-<section id="sobre-mi" class="py-16 sm:py-20 px-5 sm:px-6 bg-canvas-alt border-y border-line">
+<section id="sobre-mi" class="relative overflow-x-clip py-16 sm:py-22 px-5 sm:px-6 bg-canvas-alt">
+  <div class="divider-fade absolute top-0 inset-x-0" aria-hidden="true"></div>
+  <div class="divider-fade absolute bottom-0 inset-x-0" aria-hidden="true"></div>
+
   <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-    <div class="md:col-span-4 flex justify-center md:justify-start">
-      <img
-        src="/img/franco/franco.jpeg"
-        alt="Franco Jeria Castro"
-        class="w-44 h-44 sm:w-52 sm:h-52 rounded-2xl object-cover object-top border border-line shadow-sm"
-        loading="lazy"
-      />
+    <div class="md:col-span-4 flex justify-center md:justify-start parallax-media">
+      <div class="rounded-2xl overflow-hidden border border-line shadow-[0_22px_50px_-28px_rgba(15,23,42,0.3)] bg-surface reveal-scale">
+        <img
+          src="/img/franco/franco.jpeg"
+          alt="Franco Jeria Castro"
+          class="w-44 h-44 sm:w-52 sm:h-52 object-cover object-top block"
+          loading="lazy"
+        />
+      </div>
     </div>
-    <div class="md:col-span-8">
+    <div class="md:col-span-8 reveal-right" style="--i: 1;">
       <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Quién realiza el trabajo</p>
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight leading-tight mb-4">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-[-0.02em] leading-tight mb-3">
         Soy Franco Jeria, desarrollo web e IA en Temuco
       </h2>
+      <div class="reveal-rule h-[2px] w-14 bg-accent/80 rounded-full mb-4" aria-hidden="true"></div>
       <p class="text-base text-ink-muted leading-relaxed mb-4">
         Antes de dedicarme al desarrollo web y la inteligencia artificial trabajé 8 años con personas como terapeuta en salud integrativa y publiqué un libro. Esa experiencia me dio un criterio práctico: un sitio solo sirve si se entiende rápido y hace fácil contactarte.
       </p>

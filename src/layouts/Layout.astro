@@ -10,7 +10,7 @@ interface Props {
 
 const {
   title = 'Franco Jeria — Web para negocios en Temuco ($79.990) | IA opcional',
-  description = 'Haz más fácil que tus clientes te encuentren y te contacten por WhatsApp. Web para negocios de Temuco, hasta 5 secciones, $79.990 CLP (reserva con $39.995). Oferta hasta el 03 de enero.',
+  description = 'Haz más fácil que tus clientes te encuentren y te contacten por WhatsApp. Web para negocios de Temuco, hasta 5 secciones: $79.990 CLP (valor regular $159.990). Oferta hasta el 03 de enero.',
   ogImage = 'https://franco-portfolio.pages.dev/img/franco/franco.jpeg',
   bodyClass = 'bg-canvas text-ink antialiased',
 } = Astro.props;
@@ -34,8 +34,16 @@ const {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <title>{title}</title>
+  <script is:inline>
+    if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.documentElement.classList.add('motion-ready');
+    }
+  </script>
 </head>
 <body class={bodyClass}>
   <slot />
+  <script>
+    import '../scripts/motion.ts';
+  </script>
 </body>
 </html>

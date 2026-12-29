@@ -17,23 +17,36 @@ const steps = [
   },
 ];
 ---
-<section id="como-funciona" class="py-16 sm:py-20 px-5 sm:px-6">
+<section id="como-funciona" class="py-16 sm:py-22 px-5 sm:px-6">
   <div class="max-w-6xl mx-auto">
-    <div class="max-w-2xl mb-10">
+    <div class="max-w-2xl mb-10 reveal">
       <p class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-2.5">Proceso simple</p>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-[-0.02em] leading-tight mb-3">
         Cómo trabajamos paso a paso
       </h2>
+      <div class="reveal-rule h-[2px] w-16 bg-accent/80 rounded-full" aria-hidden="true"></div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-      {steps.map((step) => (
-        <div class="flex flex-col bg-surface rounded-2xl border border-line p-6">
-          <span class="text-2xl font-extrabold text-accent tabular-price mb-3">{step.num}</span>
-          <h3 class="text-lg font-bold text-ink leading-snug mb-2">{step.title}</h3>
-          <p class="text-sm text-ink-muted leading-relaxed flex-1">{step.body}</p>
-        </div>
-      ))}
+    <div class="relative" data-beam-parent>
+      <!-- Línea conectora horizontal (desktop) dibujada con el scroll -->
+      <div class="hidden md:block absolute top-11 left-[14%] right-[14%] h-[2px] bg-line/70 pointer-events-none" aria-hidden="true">
+        <div class="process-beam h-full w-full bg-gradient-to-r from-accent via-wa to-accent rounded-full"></div>
+      </div>
+
+      <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        {steps.map((step, idx) => (
+          <div
+            style={`--i: ${idx};`}
+            class="reveal card-lift flex flex-col bg-surface rounded-2xl border border-line p-6"
+          >
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-accent-soft text-accent-dark font-extrabold text-lg tabular-price mb-4 border border-accent/20">
+              {step.num}
+            </span>
+            <h3 class="text-lg font-bold text-ink leading-snug mb-2">{step.title}</h3>
+            <p class="text-sm text-ink-muted leading-relaxed flex-1">{step.body}</p>
+          </div>
+        ))}
+      </div>
     </div>
   </div>
 </section>
